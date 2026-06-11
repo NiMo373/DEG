@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delta Erebus Group — Strategic Clarity for Mission-Critical Work</title>
+<meta name="description" content="Delta Erebus Group supports mission-critical organizations and high-trust teams as they navigate complexity with intelligence and intent. Private strategic consultancy — Virginia, United States.">
+<meta property="og:title" content="Delta Erebus Group">
+<meta property="og:description" content="Navigate complexity. Move with intent. Private strategic consultancy for mission-critical organizations and high-trust teams.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 28 8v9c0 7-5.5 11-12 12C9.5 28 4 24 4 17V8Z' fill='%23102538' stroke='%23cca96a' stroke-width='1.6'/%3E%3Cpath d='M16 10 22 21H10Z' fill='none' stroke='%23cca96a' stroke-width='1.6'/%3E%3Cpath d='M16 7v18' stroke='%23cca96a' stroke-width='1.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   DELTA EREBUS GROUP — design tokens
+   Derived from brand identity: navy #102538, metallic gold
+   ============================================================ */
+:root{
+  --void:#04080e;
+  --abyss:#060b13;
+  --navy-deep:#0b1826;
+  --navy:#102538;
+  --gold:#cca96a;
+  --gold-bright:#f6e9c7;
+  --bronze:#8e6639;
+  --bronze-deep:#653a19;
+  --ash:#a9b6c3;
+  --ash-dim:#6d7c8b;
+  --paper:#f1f2f2;
+  --line:rgba(204,169,106,.16);
+  --line-dim:rgba(204,169,106,.08);
+  --grad-gold:linear-gradient(105deg,#f6e9c7 0%,#cca96a 42%,#a9834e 72%,#8e6639 100%);
+  --font-display:'Marcellus',Georgia,serif;
+  --font-body:'Archivo',-apple-system,Helvetica,Arial,sans-serif;
+  --font-mono:'IBM Plex Mono',ui-monospace,'SF Mono',monospace;
+  --w-max:1180px;
+  --pad:clamp(1.25rem,4vw,3rem);
+  --chamfer:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html:focus-within{scroll-behavior:smooth}
+body{
+  background:var(--abyss);
+  color:var(--ash);
+  font-family:var(--font-body);
+  font-size:1.0625rem;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+::selection{background:rgba(204,169,106,.28);color:var(--paper)}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:none;color:inherit}
+:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
+
+.container{max-width:var(--w-max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.mono{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:400}
+.mono-dim{color:var(--ash-dim)}
+
+/* gold gradient text — metallic, matching the emblem */
+.gold-text{
+  color:var(--gold);
+  background:var(--grad-gold);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* ============================================================
+   SECTION SCAFFOLD — every section opens like a dossier file
+   ============================================================ */
+section{position:relative;padding:clamp(5.5rem,11vw,9rem) 0}
+.file-head{display:flex;align-items:center;gap:1.1rem;margin-bottom:clamp(2.5rem,5vw,4rem)}
+.file-head::before{content:"";width:9px;height:9px;background:var(--gold);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);flex:none}
+.file-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.file-head .mono{white-space:nowrap}
+
+h2{
+  font-family:var(--font-display);
+  font-weight:400;
+  font-size:clamp(1.9rem,4.4vw,3.1rem);
+  line-height:1.14;
+  letter-spacing:.015em;
+  color:var(--paper);
+  text-transform:uppercase;
+}
+h3{font-family:var(--font-display);font-weight:400;color:var(--paper);letter-spacing:.02em}
+.lede{font-size:clamp(1.1rem,1.9vw,1.3rem);line-height:1.6;color:var(--ash);max-width:46ch}
+
+/* ============================================================
+   BUTTONS — chamfered, tactical
+   ============================================================ */
+.btn{
+  position:relative;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-family:var(--font-mono);font-size:.74rem;font-weight:500;
+  letter-spacing:.2em;text-transform:uppercase;
+  padding:1.05rem 1.9rem;
+  color:var(--gold);
+  /* the visible background IS the border layer — clipped to the chamfer */
+  background:linear-gradient(135deg,rgba(246,233,199,.95),rgba(204,169,106,.85) 40%,rgba(142,102,57,.5));
+  clip-path:var(--chamfer);
+  transition:color .35s ease,background .35s ease;
+}
+.btn::before{/* inner dark plate, inset 1px, same chamfer — leaves a true border on every edge */
+  content:"";position:absolute;inset:1px;
+  background:#0a131f;
+  clip-path:polygon(0 0,calc(100% - 11.4px) 0,100% 11.4px,100% 100%,11.4px 100%,0 calc(100% - 11.4px));
+  transition:opacity .35s ease,background .35s ease;
+  pointer-events:none;
+}
+.btn>span{position:relative;z-index:1;display:inline-flex;align-items:center;gap:.7rem}
+.btn:hover{color:var(--void)}
+.btn:hover::before{opacity:0}
+.btn:hover .btn-arrow{transform:translateX(4px)}
+.btn:focus-visible{outline:none;background:var(--gold-bright);color:var(--gold-bright)}
+.btn:focus-visible:hover{color:var(--void)}
+.btn-arrow{transition:transform .35s ease}
+.btn-ghost{background:linear-gradient(135deg,rgba(169,182,195,.5),rgba(169,182,195,.16));color:var(--ash)}
+.btn-ghost:hover{color:var(--paper)}
+.btn-ghost:hover::before{opacity:1;background:#16242f}
+
+/* ============================================================
+   NAV
+   ============================================================ */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:90;
+  padding:1.1rem 0;
+  transition:background .4s ease,padding .4s ease,border-color .4s ease;
+  border-bottom:1px solid transparent;
+}
+.nav.scrolled{
+  background:rgba(4,8,14,.78);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom-color:var(--line-dim);
+  padding:.7rem 0;
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.brand{display:flex;align-items:center;gap:.8rem}
+.brand-shield{width:34px;height:38px;flex:none;filter:drop-shadow(0 0 12px rgba(204,169,106,.25))}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-name{font-family:var(--font-body);font-weight:600;font-size:.95rem;letter-spacing:.14em;color:var(--paper)}
+.brand-sub{font-family:var(--font-mono);font-size:.55rem;letter-spacing:.62em;color:var(--gold);margin-top:.3rem}
+.nav-links{display:flex;align-items:center;gap:2.2rem}
+.nav-link{
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ash);position:relative;padding:.4rem 0;
+  transition:color .3s ease;
+}
+.nav-link::after{
+  content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;
+  background:var(--gold);transform:scaleX(0);transform-origin:left;
+  transition:transform .35s ease;
+}
+.nav-link:hover{color:var(--gold-bright)}
+.nav-link:hover::after{transform:scaleX(1)}
+.nav .btn{padding:.75rem 1.3rem;font-size:.66rem}
+.menu-btn{display:none;flex-direction:column;gap:6px;padding:.6rem;z-index:120}
+.menu-btn span{width:26px;height:1.5px;background:var(--gold);transition:transform .35s ease,opacity .3s ease}
+body.menu-open .menu-btn span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+body.menu-open .menu-btn span:nth-child(2){opacity:0}
+body.menu-open .menu-btn span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+.mobile-menu{
+  position:fixed;inset:0;z-index:100;
+  background:rgba(4,8,14,.96);
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  padding:0 var(--pad);gap:.4rem;
+  opacity:0;visibility:hidden;transition:opacity .4s ease,visibility .4s ease;
+}
+body.menu-open .mobile-menu{opacity:1;visibility:visible}
+.mobile-menu a{
+  font-family:var(--font-display);font-size:clamp(1.8rem,7vw,2.6rem);
+  color:var(--paper);text-transform:uppercase;letter-spacing:.03em;
+  padding:.5rem 0;display:flex;align-items:baseline;gap:1rem;
+  transform:translateY(14px);opacity:0;transition:transform .5s ease,opacity .5s ease,color .3s ease;
+}
+.mobile-menu a:hover{color:var(--gold)}
+.mobile-menu a .mono{font-size:.65rem}
+body.menu-open .mobile-menu a{transform:translateY(0);opacity:1}
+body.menu-open .mobile-menu a:nth-child(1){transition-delay:.05s}
+body.menu-open .mobile-menu a:nth-child(2){transition-delay:.1s}
+body.menu-open .mobile-menu a:nth-child(3){transition-delay:.15s}
+body.menu-open .mobile-menu a:nth-child(4){transition-delay:.2s}
+body.menu-open .mobile-menu a:nth-child(5){transition-delay:.25s}
+body.menu-open .mobile-menu a:nth-child(6){transition-delay:.3s}
+body.menu-open{overflow:hidden}
+</style>
+
+<style>
+/* ============================================================
+   HERO — the signal map
+   ============================================================ */
+.hero{
+  position:relative;min-height:100svh;
+  display:flex;flex-direction:column;justify-content:center;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse 90% 70% at 72% 38%,rgba(16,37,56,.85) 0%,rgba(6,11,19,0) 62%),
+    var(--abyss);
+}
+.hero-grid{
+  position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(204,169,106,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(204,169,106,.035) 1px,transparent 1px);
+  background-size:72px 72px;
+  -webkit-mask-image:radial-gradient(ellipse 75% 65% at 62% 45%,#000 30%,transparent 78%);
+  mask-image:radial-gradient(ellipse 75% 65% at 62% 45%,#000 30%,transparent 78%);
+}
+#radar{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-vignette{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(6,11,19,.55) 0%,transparent 18%,transparent 70%,var(--abyss) 100%),
+    radial-gradient(ellipse 120% 100% at 50% 50%,transparent 55%,rgba(4,8,14,.6) 100%);
+}
+.hero-inner{position:relative;z-index:2;width:100%;padding-top:5rem}
+.hero-eyebrow{display:flex;align-items:center;gap:1rem;margin-bottom:2.2rem}
+.hero-eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+h1{
+  font-family:var(--font-display);font-weight:400;
+  font-size:clamp(2.5rem,7.2vw,5.4rem);
+  line-height:1.06;letter-spacing:.012em;
+  color:var(--paper);text-transform:uppercase;
+  max-width:14ch;
+}
+.hero-sub{
+  margin-top:2rem;max-width:44ch;
+  font-size:clamp(1.05rem,1.8vw,1.25rem);line-height:1.65;color:var(--ash);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:1.1rem;margin-top:3rem}
+.hero-status{
+  position:absolute;left:var(--pad);bottom:2rem;z-index:2;
+  display:flex;align-items:center;gap:.8rem;
+  font-size:.66rem;color:var(--ash-dim);letter-spacing:.16em;
+}
+.hero-status .pulse{
+  width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none;
+  box-shadow:0 0 0 0 rgba(204,169,106,.5);
+  animation:pulse 2.6s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(204,169,106,.45)}
+  70%{box-shadow:0 0 0 9px rgba(204,169,106,0)}
+  100%{box-shadow:0 0 0 0 rgba(204,169,106,0)}
+}
+.scroll-cue{
+  position:absolute;right:var(--pad);bottom:2rem;z-index:2;
+  display:flex;flex-direction:column;align-items:center;gap:.7rem;
+}
+.scroll-cue .mono{writing-mode:vertical-rl;font-size:.6rem;color:var(--ash-dim)}
+.scroll-cue .cue-line{width:1px;height:54px;background:linear-gradient(180deg,var(--gold),transparent);overflow:hidden;position:relative}
+.scroll-cue .cue-line::after{
+  content:"";position:absolute;left:0;top:-40%;width:100%;height:40%;
+  background:var(--gold-bright);animation:cuedrop 2.4s ease-in-out infinite;
+}
+@keyframes cuedrop{0%{top:-40%}60%,100%{top:110%}}
+
+/* page-load choreography */
+.rise{opacity:0;transform:translateY(22px);animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards}
+.rise.d1{animation-delay:.15s}.rise.d2{animation-delay:.3s}.rise.d3{animation-delay:.5s}.rise.d4{animation-delay:.7s}
+@keyframes rise{to{opacity:1;transform:translateY(0)}}
+
+/* scroll reveals */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:translateY(0)}
+.reveal.dl1{transition-delay:.08s}.reveal.dl2{transition-delay:.16s}.reveal.dl3{transition-delay:.24s}
+.reveal.dl4{transition-delay:.32s}.reveal.dl5{transition-delay:.4s}
+
+/* ============================================================
+   FILE 01 — SITUATION
+   ============================================================ */
+.situation .container{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,5.5rem);align-items:start}
+.situation h2{margin-bottom:1.8rem}
+.situation .lede strong{color:var(--paper);font-weight:500}
+.sit-side{border-left:1px solid var(--line);padding-left:clamp(1.4rem,3vw,2.4rem);display:flex;flex-direction:column;gap:1.9rem;margin-top:.5rem}
+.sit-point .mono{display:block;margin-bottom:.55rem}
+.sit-point p{font-size:.98rem;color:var(--ash)}
+.sit-point p em{font-style:normal;color:var(--gold)}
+
+/* ============================================================
+   FILE 02 — CAPABILITIES
+   ============================================================ */
+.capabilities{background:linear-gradient(180deg,var(--abyss) 0%,var(--navy-deep) 50%,var(--abyss) 100%)}
+.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-dim);border:1px solid var(--line-dim)}
+.cap{
+  position:relative;background:var(--abyss);
+  padding:clamp(1.8rem,3vw,2.6rem);
+  transition:background .45s ease;
+}
+.cap:hover{background:var(--navy-deep)}
+.cap-id{display:block;margin-bottom:1.6rem;color:var(--ash-dim);transition:color .4s ease}
+.cap:hover .cap-id{color:var(--gold)}
+.cap h3{font-size:1.32rem;margin-bottom:.9rem;line-height:1.25}
+.cap p{font-size:.95rem;line-height:1.62;color:var(--ash-dim);transition:color .4s ease}
+.cap:hover p{color:var(--ash)}
+.tick{position:absolute;width:14px;height:14px;pointer-events:none;transition:width .4s ease,height .4s ease,opacity .4s ease;opacity:.55}
+.tick::before,.tick::after{content:"";position:absolute;background:var(--gold)}
+.tick.tl{top:10px;left:10px}
+.tick.tl::before{top:0;left:0;width:100%;height:1px}
+.tick.tl::after{top:0;left:0;width:1px;height:100%}
+.tick.br{bottom:10px;right:10px}
+.tick.br::before{bottom:0;right:0;width:100%;height:1px}
+.tick.br::after{bottom:0;right:0;width:1px;height:100%}
+.cap:hover .tick{width:22px;height:22px;opacity:1}
+
+/* ============================================================
+   FILE 03 — DOCTRINE
+   ============================================================ */
+.doctrine .container{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:clamp(2.5rem,6vw,5.5rem)}
+.doctrine-intro{position:sticky;top:7rem;align-self:start}
+.doctrine-intro h2{margin-bottom:1.6rem}
+.doctrine-intro p{max-width:36ch;color:var(--ash-dim)}
+.doc-list{list-style:none;position:relative}
+.doc-list::before{content:"";position:absolute;left:13px;top:14px;bottom:14px;width:1px;background:linear-gradient(180deg,var(--line),var(--line-dim))}
+.doc{position:relative;display:grid;grid-template-columns:64px 1fr;gap:1.2rem;padding:1.7rem 0}
+.doc + .doc{border-top:1px solid rgba(204,169,106,.07)}
+.doc-n{
+  font-family:var(--font-mono);font-size:.78rem;color:var(--gold);letter-spacing:.1em;
+  width:27px;height:27px;display:flex;align-items:center;justify-content:center;
+  background:var(--abyss);border:1px solid var(--line);
+  position:relative;z-index:1;
+  transform:rotate(45deg);
+}
+.doc-n span{transform:rotate(-45deg)}
+.doc h3{font-size:1.42rem;margin-bottom:.55rem;line-height:1.3}
+.doc p{font-size:.97rem;color:var(--ash-dim);max-width:52ch}
+
+/* ============================================================
+   FILE 04 — CLIENTELE
+   ============================================================ */
+.serve{background:linear-gradient(180deg,var(--abyss),var(--navy-deep) 120%)}
+.serve .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(2.5rem,6vw,5.5rem);align-items:start}
+.serve h2{margin-bottom:1.6rem}
+.serve-note{color:var(--ash-dim);max-width:38ch}
+.roster{list-style:none;border-top:1px solid var(--line)}
+.roster li{
+  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
+  padding:1.45rem .3rem;border-bottom:1px solid var(--line-dim);
+  transition:padding-left .4s ease,background .4s ease;
+}
+.roster li:hover{padding-left:1rem;background:rgba(204,169,106,.03)}
+.roster .r-name{font-family:var(--font-display);font-size:clamp(1.15rem,2.2vw,1.5rem);color:var(--paper);letter-spacing:.02em}
+.roster .mono{font-size:.62rem;color:var(--ash-dim);white-space:nowrap;transition:color .4s ease}
+.roster li:hover .mono{color:var(--gold)}
+.serve-close{margin-top:2.6rem;font-size:1.08rem;color:var(--ash)}
+.serve-close .gold-text{font-weight:500}
+</style>
+
+<style>
+/* ============================================================
+   FILE 05 — THE DIFFERENCE (doctrine of negation)
+   ============================================================ */
+.difference{overflow:hidden;text-align:left}
+.difference .watermark{
+  position:absolute;right:-6%;top:50%;transform:translateY(-50%);
+  width:clamp(340px,46vw,640px);height:auto;opacity:.055;pointer-events:none;
+  filter:saturate(.7);
+}
+.diff-inner{position:relative;z-index:1;max-width:880px}
+.neg{
+  font-family:var(--font-display);font-weight:400;text-transform:uppercase;
+  font-size:clamp(1.5rem,4.4vw,2.9rem);line-height:1.25;letter-spacing:.015em;
+  color:var(--ash-dim);
+  padding:1.1rem 0;border-bottom:1px solid rgba(204,169,106,.07);
+  display:flex;align-items:baseline;gap:1.4rem;
+}
+.neg .mono{font-size:.62rem;color:var(--bronze);flex:none;transform:translateY(-6px)}
+.neg-t{flex:1}
+.neg em{font-style:normal;color:var(--ash)}
+.aff{
+  margin-top:3rem;
+  font-family:var(--font-display);text-transform:uppercase;
+  font-size:clamp(1.7rem,5vw,3.3rem);line-height:1.2;letter-spacing:.015em;
+}
+.aff-sub{margin-top:1.4rem;color:var(--ash-dim);max-width:52ch}
+
+/* ============================================================
+   FILE 06 — CONTACT / OPEN A CHANNEL
+   ============================================================ */
+.contact{background:linear-gradient(180deg,var(--abyss) 0%,var(--navy-deep) 100%)}
+.contact .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(2.5rem,6vw,5rem);align-items:start}
+.contact h2{margin-bottom:1.4rem}
+.contact-copy p{max-width:42ch;color:var(--ash)}
+.channel-meta{margin-top:2.8rem;border-top:1px solid var(--line);display:flex;flex-direction:column}
+.channel-row{
+  display:grid;grid-template-columns:130px 1fr;gap:1.2rem;align-items:baseline;
+  padding:1.05rem 0;border-bottom:1px solid var(--line-dim);
+}
+.channel-row .mono{font-size:.62rem;color:var(--ash-dim)}
+.channel-row p,.channel-row a{font-size:.96rem;color:var(--paper)}
+.channel-row a{border-bottom:1px solid var(--line);transition:color .3s ease,border-color .3s ease}
+.channel-row a:hover{color:var(--gold-bright);border-color:var(--gold)}
+
+.console{
+  position:relative;background:rgba(4,8,14,.55);
+  border:1px solid var(--line);
+  padding:clamp(1.6rem,3.4vw,2.6rem);
+  clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,20px 100%,0 calc(100% - 20px));
+}
+.console-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:2rem;gap:1rem}
+.console-head .mono{color:var(--gold)}
+.console-head .status{display:flex;align-items:center;gap:.55rem;font-size:.6rem;color:var(--ash-dim)}
+.console-head .status::before{content:"";width:6px;height:6px;border-radius:50%;background:#7fc88f;box-shadow:0 0 8px rgba(127,200,143,.8)}
+.field{margin-bottom:1.5rem}
+.field label{display:block;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash-dim);margin-bottom:.55rem}
+.field input,.field textarea{
+  width:100%;background:transparent;
+  border:none;border-bottom:1px solid var(--line);
+  color:var(--paper);font-family:var(--font-body);font-size:1rem;
+  padding:.6rem 0;transition:border-color .3s ease;
+}
+.field input:focus,.field textarea:focus{outline:none;border-bottom-color:var(--gold)}
+.field input::placeholder,.field textarea::placeholder{color:rgba(109,124,139,.55)}
+.field textarea{resize:vertical;min-height:96px;line-height:1.55}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.console .btn{width:100%;justify-content:center;margin-top:.4rem}
+.console-note{margin-top:1.1rem;font-size:.68rem;color:var(--ash-dim);font-family:var(--font-mono);letter-spacing:.08em;text-align:center}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer{border-top:1px solid var(--line-dim);padding:3rem 0 2.4rem;background:var(--void)}
+.foot-inner{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.foot-brand{display:flex;align-items:center;gap:.9rem}
+.foot-brand svg{width:30px;height:34px;opacity:.9}
+.foot-brand .brand-name{font-size:.85rem}
+.foot-brand .brand-sub{font-size:.5rem}
+.foot-links{display:flex;gap:1.8rem}
+.foot-links a{font-family:var(--font-mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ash-dim);transition:color .3s ease}
+.foot-links a:hover{color:var(--gold)}
+.foot-legal{width:100%;margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid rgba(204,169,106,.06);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.foot-legal .mono{font-size:.6rem;color:var(--ash-dim);letter-spacing:.14em}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1020px){
+  .cap-grid{grid-template-columns:repeat(2,1fr)}
+  .doctrine .container{grid-template-columns:1fr}
+  .doctrine-intro{position:static}
+}
+@media (max-width:860px){
+  .nav-links{display:none}
+  .menu-btn{display:flex}
+  .situation .container,.serve .container,.contact .container{grid-template-columns:1fr}
+  .sit-side{border-left:none;border-top:1px solid var(--line);padding-left:0;padding-top:2rem}
+  .difference .watermark{right:-30%;opacity:.04}
+}
+@media (max-width:620px){
+  .cap-grid{grid-template-columns:1fr}
+  .channel-row{grid-template-columns:1fr;gap:.35rem}
+  .channel-row a{word-break:break-word}
+  .hide-sm{display:none}
+  .field-row{grid-template-columns:1fr}
+  .scroll-cue{display:none}
+  .hero-status{font-size:.58rem;right:var(--pad)}
+  .doc{grid-template-columns:48px 1fr;gap:.9rem}
+  .neg{gap:.9rem}
+}
+
+/* ============================================================
+   PRINT
+   ============================================================ */
+@media print{
+  .reveal,.rise{opacity:1!important;transform:none!important}
+  #radar,.hero-grid,.scroll-cue,.menu-btn{display:none!important}
+  body{background:#fff;color:#222}
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  .rise,.reveal{opacity:1;transform:none;animation:none}
+  .scroll-cue .cue-line::after{animation:none;display:none}
+}
+</style>
+
+</head>
+<body id="top">
+
+<!-- Brand emblem (inlined once, reused via <use>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="de-shield" viewBox="0 0 450 500"><defs><style> .dec-1 { fill: url(#de-lg-8); } .dec-2 { fill: url(#de-lg-7); } .dec-3 { fill: url(#de-lg-5); } .dec-4 { fill: url(#de-lg-6); } .dec-5 { fill: url(#de-lg-9); } .dec-6 { fill: url(#de-lg-4); } .dec-7 { fill: url(#de-lg-3); } .dec-8 { fill: url(#de-lg-2); } .dec-9 { fill: url(#de-lg); } .dec-10 { fill: url(#de-lg-43); } .dec-11 { fill: url(#de-lg-40); } .dec-12 { fill: url(#de-lg-41); } .dec-13 { fill: url(#de-lg-42); } .dec-14 { fill: url(#de-lg-10); } .dec-15 { fill: url(#de-lg-11); } .dec-16 { fill: url(#de-lg-12); } .dec-17 { fill: url(#de-lg-13); } .dec-18 { fill: url(#de-lg-19); } .dec-19 { fill: url(#de-lg-14); } .dec-20 { fill: url(#de-lg-21); } .dec-21 { fill: url(#de-lg-20); } .dec-22 { fill: url(#de-lg-22); } .dec-23 { fill: url(#de-lg-23); } .dec-24 { fill: url(#de-lg-28); } .dec-25 { fill: url(#de-lg-25); } .dec-26 { fill: url(#de-lg-32); } .dec-27 { fill: url(#de-lg-31); } .dec-28 { fill: url(#de-lg-33); } .dec-29 { fill: url(#de-lg-30); } .dec-30 { fill: url(#de-lg-15); } .dec-31 { fill: url(#de-lg-16); } .dec-32 { fill: url(#de-lg-17); } .dec-33 { fill: url(#de-lg-18); } .dec-34 { fill: url(#de-lg-35); } .dec-35 { fill: url(#de-lg-34); } .dec-36 { fill: url(#de-lg-36); } .dec-37 { fill: url(#de-lg-38); } .dec-38 { fill: url(#de-lg-27); } .dec-39 { fill: url(#de-lg-24); } .dec-40 { fill: url(#de-lg-26); } .dec-41 { fill: url(#de-lg-29); } .dec-42 { fill: url(#de-lg-37); } .dec-43 { fill: url(#de-lg-39); } </style><linearGradient id="de-lg" x1="237.46" y1="158.63" x2="134.95" y2="457.95" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#13273a"/><stop offset=".15" stop-color="#0e2133"/><stop offset=".6" stop-color="#051625"/><stop offset=".99" stop-color="#021221"/></linearGradient><linearGradient id="de-lg-2" x1="98.11" y1="80.82" x2="402.59" y2="389.63" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cca96a"/><stop offset=".05" stop-color="#a9834e"/><stop offset=".09" stop-color="#8b6337"/><stop offset=".14" stop-color="#764c26"/><stop offset=".18" stop-color="#693e1c"/><stop offset=".22" stop-color="#653a19"/><stop offset=".33" stop-color="#8e6639"/><stop offset=".44" stop-color="#af8a53"/><stop offset=".53" stop-color="#c4a064"/><stop offset=".59" stop-color="#cca96a"/><stop offset=".64" stop-color="#d8bc86"/><stop offset=".72" stop-color="#eddcb5"/><stop offset=".76" stop-color="#f6e9c7"/><stop offset=".81" stop-color="#f4e6c3"/><stop offset=".85" stop-color="#f0e0ba"/><stop offset=".89" stop-color="#e8d5a9"/><stop offset=".92" stop-color="#dec593"/><stop offset=".95" stop-color="#d1b075"/><stop offset=".96" stop-color="#cca96a"/></linearGradient><linearGradient id="de-lg-3" x1="57.89" y1="43.17" x2="391.97" y2="434.71" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#653a19"/><stop offset=".05" stop-color="#8e6639"/><stop offset=".1" stop-color="#af8a53"/><stop offset=".13" stop-color="#c4a064"/><stop offset=".16" stop-color="#cca96a"/><stop offset=".59" stop-color="#cca96a"/><stop offset=".64" stop-color="#d8bc86"/><stop offset=".72" stop-color="#eddcb5"/><stop offset=".76" stop-color="#f6e9c7"/><stop offset=".81" stop-color="#f4e6c3"/><stop offset=".85" stop-color="#f0e0ba"/><stop offset=".89" stop-color="#e8d5a9"/><stop offset=".92" stop-color="#dec593"/><stop offset=".95" stop-color="#d1b075"/><stop offset=".96" stop-color="#cca96a"/></linearGradient><linearGradient id="de-lg-4" x1="224.72" y1="136.53" x2="226.27" y2="180.29" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#653a19"/><stop offset=".25" stop-color="#886034" stop-opacity=".65"/><stop offset=".56" stop-color="#ad8751" stop-opacity=".3"/><stop offset=".8" stop-color="#c3a063" stop-opacity=".08"/><stop offset=".96" stop-color="#cca96a" stop-opacity="0"/></linearGradient><linearGradient id="de-lg-5" x1="311.43" y1="232.57" x2="365.97" y2="293.04" xlink:href="#de-lg-2"/><linearGradient id="de-lg-6" x1="282.39" y1="123.99" x2="360.52" y2="217" xlink:href="#de-lg-2"/><linearGradient id="de-lg-7" x1="283.73" y1="416.63" x2="294.98" y2="321.67" xlink:href="#de-lg-2"/><linearGradient id="de-lg-8" x1="155.18" y1="401.4" x2="166.43" y2="306.44" xlink:href="#de-lg-2"/><linearGradient id="de-lg-9" x1="291.6" y1="144.68" x2="291.6" y2="232.61" xlink:href="#de-lg-2"/><linearGradient id="de-lg-10" x1="490.19" y1="372.03" x2="18.75" y2="124.64" xlink:href="#de-lg-2"/><linearGradient id="de-lg-11" x1="528.75" y1="-55.39" x2="58.09" y2="361.52" xlink:href="#de-lg-2"/><linearGradient id="de-lg-12" x1="109.12" y1="150.58" x2="240.96" y2="351.81" xlink:href="#de-lg-2"/><linearGradient id="de-lg-13" x1="217.24" y1="185.3" x2="269.23" y2="515.19" xlink:href="#de-lg-3"/><linearGradient id="de-lg-14" x1="317.93" y1="286.21" x2="110.48" y2="224.98" xlink:href="#de-lg-2"/><linearGradient id="de-lg-15" x1="172.15" y1="198.71" x2="282.54" y2="397.81" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cca96a"/><stop offset=".05" stop-color="#a9834e"/><stop offset=".09" stop-color="#8b6337"/><stop offset=".14" stop-color="#764c26"/><stop offset=".18" stop-color="#693e1c"/><stop offset=".22" stop-color="#653a19"/><stop offset=".29" stop-color="#8e6639"/><stop offset=".36" stop-color="#af8a53"/><stop offset=".41" stop-color="#c4a064"/><stop offset=".45" stop-color="#cca96a"/><stop offset=".53" stop-color="#d8bc86"/><stop offset=".69" stop-color="#eddcb5"/><stop offset=".76" stop-color="#f6e9c7"/><stop offset=".81" stop-color="#f4e6c3"/><stop offset=".85" stop-color="#f0e0ba"/><stop offset=".89" stop-color="#e8d5a9"/><stop offset=".92" stop-color="#dec593"/><stop offset=".95" stop-color="#d1b075"/><stop offset=".96" stop-color="#cca96a"/></linearGradient><linearGradient id="de-lg-16" x1="234.62" y1="324.76" x2="282.68" y2="322.59" xlink:href="#de-lg-4"/><linearGradient id="de-lg-17" x1="3139.68" y1="324.76" x2="3187.74" y2="322.59" gradientTransform="translate(3355.06) rotate(-180) scale(1 -1)" xlink:href="#de-lg-4"/><linearGradient id="de-lg-18" x1="240.18" y1="330.24" x2="74.08" y2="339.93" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cca96a"/><stop offset=".05" stop-color="#a9834e"/><stop offset=".09" stop-color="#8b6337"/><stop offset=".14" stop-color="#764c26"/><stop offset=".18" stop-color="#693e1c"/><stop offset=".22" stop-color="#653a19"/><stop offset=".33" stop-color="#8e6639"/><stop offset=".44" stop-color="#af8a53"/><stop offset=".53" stop-color="#c4a064"/><stop offset=".59" stop-color="#cca96a"/><stop offset=".96" stop-color="#cca96a"/></linearGradient><linearGradient id="de-lg-19" x1="2818.09" y1="330.24" x2="2651.99" y2="339.93" gradientTransform="translate(3028) rotate(-180) scale(1 -1)" xlink:href="#de-lg-2"/><linearGradient id="de-lg-20" x1="259.2" y1="193.9" x2="202.91" y2="181.95" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cca96a" stop-opacity="0"/><stop offset=".05" stop-color="#cfae71" stop-opacity=".08"/><stop offset=".2" stop-color="#d9bd87" stop-opacity=".32"/><stop offset=".34" stop-color="#e2ca9b" stop-opacity=".53"/><stop offset=".49" stop-color="#e9d5aa" stop-opacity=".7"/><stop offset=".63" stop-color="#eedeb7" stop-opacity=".83"/><stop offset=".76" stop-color="#f2e4bf" stop-opacity=".92"/><stop offset=".89" stop-color="#f5e7c5" stop-opacity=".98"/><stop offset="1" stop-color="#f6e9c7"/></linearGradient><linearGradient id="de-lg-21" x1="224.58" y1="304.02" x2="237.73" y2="304.02" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cca96a"/><stop offset=".12" stop-color="#d4b67d"/><stop offset=".36" stop-color="#e3cc9d"/><stop offset=".59" stop-color="#eddcb4"/><stop offset=".81" stop-color="#f3e5c2"/><stop offset="1" stop-color="#f6e9c7"/></linearGradient><linearGradient id="de-lg-22" x1="225.45" x2="212.3" xlink:href="#de-lg-21"/><linearGradient id="de-lg-23" x1="319.68" y1="301.28" x2="283.53" y2="355.5" xlink:href="#de-lg-4"/><linearGradient id="de-lg-24" x1="174.45" y1="339.24" x2="118.49" y2="305.78" xlink:href="#de-lg-20"/><linearGradient id="de-lg-25" x1="370.3" y1="222.98" x2="250.68" y2="127.13" xlink:href="#de-lg-2"/><linearGradient id="de-lg-26" x1="4507.32" y1="123.99" x2="4585.45" y2="217" gradientTransform="translate(4672.21) rotate(-180) scale(1 -1)" xlink:href="#de-lg-2"/><linearGradient id="de-lg-27" x1="4595.23" y1="222.98" x2="4475.61" y2="127.13" gradientTransform="translate(4672.21) rotate(-180) scale(1 -1)" xlink:href="#de-lg-2"/><linearGradient id="de-lg-28" x1="256" y1="160.26" x2="264.05" y2="169.84" xlink:href="#de-lg-2"/><linearGradient id="de-lg-29" x1="390.31" y1="242.46" x2="259.63" y2="196.32" xlink:href="#de-lg-2"/><linearGradient id="de-lg-30" x1="4453.08" y1="144.68" x2="4453.08" y2="232.61" gradientTransform="translate(4611.48) rotate(-180) scale(1 -1)" xlink:href="#de-lg-2"/><linearGradient id="de-lg-31" x1="4417.49" y1="160.26" x2="4425.53" y2="169.84" gradientTransform="translate(4611.48) rotate(-180) scale(1 -1)" xlink:href="#de-lg-2"/><linearGradient id="de-lg-32" x1="4551.8" y1="242.46" x2="4421.12" y2="196.32" gradientTransform="translate(4611.48) rotate(-180) scale(1 -1)" xlink:href="#de-lg-2"/><linearGradient id="de-lg-33" x1="413.91" y1="294.15" x2="267.57" y2="268.59" xlink:href="#de-lg-2"/><linearGradient id="de-lg-34" x1="4567.51" y1="232.57" x2="4622.05" y2="293.04" gradientTransform="translate(4705.56) rotate(-180) scale(1 -1)" xlink:href="#de-lg-2"/><linearGradient id="de-lg-35" x1="4669.99" y1="294.15" x2="4523.65" y2="268.59" gradientTransform="translate(4705.56) rotate(-180) scale(1 -1)" xlink:href="#de-lg-2"/><linearGradient id="de-lg-36" x1="212.31" y1="94.92" x2="234.44" y2="124.31" xlink:href="#de-lg-20"/><linearGradient id="de-lg-37" x1="214.5" y1="107.14" x2="256.01" y2="97.61" xlink:href="#de-lg-4"/><linearGradient id="de-lg-38" x1="217.95" y1="122.25" x2="212.67" y2="103.72" xlink:href="#de-lg-20"/><linearGradient id="de-lg-39" x1="233.93" y1="102.77" x2="238.11" y2="123.77" xlink:href="#de-lg-4"/><linearGradient id="de-lg-40" x1="230.46" y1="139.5" x2="215.4" y2="96.12" xlink:href="#de-lg-4"/><linearGradient id="de-lg-41" x1="230.5" y1="93.41" x2="231.74" y2="134.58" xlink:href="#de-lg-20"/><linearGradient id="de-lg-42" x1="177.92" y1="134.38" x2="220.05" y2="158.83" gradientUnits="userSpaceOnUse"><stop offset=".18" stop-color="#653a19"/><stop offset=".3" stop-color="#8e6639"/><stop offset=".43" stop-color="#af8a53"/><stop offset=".53" stop-color="#c4a064"/><stop offset=".59" stop-color="#cca96a"/><stop offset=".64" stop-color="#d8bc86"/><stop offset=".72" stop-color="#eddcb5"/><stop offset=".76" stop-color="#f6e9c7"/><stop offset=".81" stop-color="#f4e6c3"/><stop offset=".85" stop-color="#f0e0ba"/><stop offset=".89" stop-color="#e8d5a9"/><stop offset=".92" stop-color="#dec593"/><stop offset=".95" stop-color="#d1b075"/><stop offset=".96" stop-color="#cca96a"/></linearGradient><linearGradient id="de-lg-43" x1="240.49" y1="138.92" x2="341.25" y2="234.58" xlink:href="#de-lg-3"/></defs><rect x="-54.85" y="-52.75" width="3096.86" height="621"/><g><path class="dec-9" d="M225,445.28c-170.52-64.67-159.54-182.58-159.54-182.58V102.21c88.73-2.37,159.54-43.77,159.54-43.77,0,0,70.81,41.41,159.54,43.77v160.49s10.98,117.91-159.54,182.58Z"/><path class="dec-8" d="M403.59,259.49V85.06c-119.38-3.75-178.59-50.05-178.59-50.05,0,0-59.21,46.3-178.59,50.05v174.43s-7.37,142.41,178.59,205.5c185.96-63.09,178.59-205.5,178.59-205.5ZM225,445.28c-170.52-64.67-159.54-182.58-159.54-182.58V102.21c88.73-2.37,159.54-43.77,159.54-43.77,0,0,70.81,41.41,159.54,43.77v160.49s10.98,117.91-159.54,182.58Z"/><path class="dec-7" d="M275.58,134.21l-5.68,7.38c-1.46,1.91-3.74,3.04-6.15,3.04h-22.85c-2.07,0-3.75,1.67-3.75,3.74v187.23s2,40.83-12.16,69.54c-14.15-28.71-12.16-69.54-12.16-69.54v-187.23c0-2.06-1.67-3.74-3.74-3.74h-22.85c-1.37,0-2.68-.36-3.83-1.01l-.14-.08-.3-.19c-.72-.47-1.35-1.06-1.89-1.76l-5.68-7.38c-.83-1.09-.06-2.67,1.31-2.67h36.41c1.05,0,1.89-.84,1.89-1.89v-27.48c-.2-1.54-4.3-3.22-6.75-4.1-.62-.23-.71-1.06-.14-1.4,6.11-3.75,14.38-16.88,17.02-21.26.39-.65,1.31-.65,1.7,0,2.65,4.37,10.92,17.51,17.02,21.26.56.34.47,1.18-.13,1.4-2.46.87-6.57,2.56-6.76,4.1v27.48c0,1.05.85,1.89,1.89,1.89h36.41c1.38,0,2.15,1.58,1.31,2.67Z"/><path class="dec-6" d="M240.91,144.63c-2.07,0-3.75,1.67-3.75,3.74v23.38h-24.33v-23.38c0-2.06-1.67-3.74-3.74-3.74h31.81Z"/><path class="dec-3" d="M363.72,257.18c-.41,6.45-2.81,36.03-12.29,49.49-.54.77-1.63.88-2.34.27l-5.29-4.61c-.38-.34-.69-.74-.89-1.18l-.04-.08c-.39-.86-.43-1.87-.07-2.79,2.1-5.4,6.92-19.43,6.92-34.66h-26.33c-.99,0-1.92-.36-2.65-1h-.01c-.26-.23-.48-.48-.68-.77l-4.02-5.92h46.51c.69,0,1.23.57,1.18,1.25Z"/><path class="dec-4" d="M363.61,230.94c.12,2.08-1.54,3.83-3.62,3.83h-6.72c-.45,0-.88-.08-1.27-.24l-.05-.02c-.3-.11-.57-.27-.82-.45l-.04-.03c-.79-.6-1.33-1.51-1.42-2.56-4.99-58.85-46.22-91.59-66.68-104.35-.64-.39-1-1.04-1.05-1.71-.06-.53.08-1.09.43-1.56l1.69-2.25c.65-.85,1.81-1.14,2.77-.68,67.81,32.41,75.83,94.09,76.78,110.01Z"/><path class="dec-2" d="M250.26,386.95l9.01-10.1s36.69-10.32,54.04-34.93h16.26s-32.73,41.96-79.3,45.03Z"/><path class="dec-1" d="M199.21,386.95l-9.01-10.1s-36.69-10.32-54.04-34.93h-16.26s32.73,41.96,79.3,45.03Z"/><path class="dec-5" d="M325.49,245.58h-7.44c-3.07-33.92-24.27-62.6-53.84-76.28l-6.5-10.58c37.06,12.71,64.38,46.37,67.77,86.87Z"/><path class="dec-14" d="M225,58.44s70.81,41.41,159.54,43.77v160.49s10.98,117.91-159.54,182.58c-170.52-64.67-159.54-182.58-159.54-182.58V102.21c88.73-2.37,159.54-43.77,159.54-43.77M225,54.35l-1.78,1.04h0c-.18.1-17.88,10.37-46.1,20.79-25.99,9.6-66.47,21.29-111.75,22.5l-3.43.09v163.78c-.23,2.77-2.07,31.82,16.19,68.75,10.99,22.22,27.03,42.68,47.68,60.82,25.7,22.56,58.65,41.56,97.94,56.46l1.25.47,1.25-.47c39.29-14.9,72.24-33.9,97.94-56.46,20.65-18.13,36.7-38.59,47.68-60.82,18.26-36.93,16.41-65.98,16.19-68.75V98.77l-3.43-.09c-45.35-1.21-85.89-12.93-111.91-22.56-28.18-10.42-45.77-20.63-45.94-20.74l-1.78-1.04h0Z"/><path class="dec-15" d="M225,36.76c3.61,2.62,18.4,12.8,44,23.17,17.33,7.02,36.18,12.78,56.02,17.1,24.38,5.31,50.33,8.47,77.16,9.39v173.14c.02.35,1.56,35.86-19.48,78.54-12.36,25.06-29.97,47.66-52.35,67.18-27.9,24.33-63.35,43.92-105.34,58.23-42-14.3-77.44-33.89-105.34-58.23-22.38-19.52-39.99-42.12-52.35-67.18-21.05-42.68-19.5-78.19-19.49-78.54v-.04s0-.04,0-.04V86.42c26.83-.92,52.78-4.08,77.16-9.39,19.84-4.32,38.69-10.08,56.02-17.1,25.6-10.37,40.39-20.55,44-23.17M225,35s-59.21,46.3-178.59,50.05v174.43s-7.37,142.41,178.59,205.5c185.96-63.09,178.59-205.5,178.59-205.5V85.06c-119.38-3.75-178.59-50.05-178.59-50.05h0Z"/><polygon class="dec-16" points="237.16 311.61 303.83 311.61 225 183.07 146.17 311.61 212.84 311.61 212.84 333.83 103.07 333.83 209.96 159.5 212.84 154.8 225 134.96 346.93 333.83 237.16 333.83 237.16 311.61"/><polygon class="dec-17" points="225 183.07 237.16 202.9 237.16 266.19 212.84 266.19 212.84 202.9 225 183.07"/><polygon class="dec-19" points="237.16 310.6 302.02 310.6 237.16 204.84 225 185.01 147.98 310.6 212.84 310.6 212.84 312.63 144.36 312.63 225 181.14 237.16 200.97 305.64 312.63 237.16 312.63 237.16 310.6"/><path class="dec-30" d="M225,405.14v-220.13l12.16,19.83v130.76s2,40.83-12.16,69.54Z"/><polygon class="dec-31" points="237.16 312.63 237.16 333.84 299.58 333.84 288.07 312.63 237.16 312.63"/><polygon class="dec-32" points="212.84 312.63 212.84 333.84 150.42 333.84 161.93 312.63 212.84 312.63"/><polygon class="dec-33" points="103.07 333.84 110.36 336.23 212.84 336.23 212.84 333.84 103.07 333.84"/><polygon class="dec-18" points="347.03 333.84 339.74 336.23 237.26 336.23 237.26 333.84 347.03 333.84"/><polygon class="dec-21" points="225 134.96 225 181.14 265.32 246.88 285.97 234.4 225 134.96"/><path class="dec-20" d="M237.2,202.9l.25,25.49.14,25.49.12,50.98-.05,25.49c-.04,4.24.06,8.5-.05,12.76-.1,4.26-.33,8.51-.65,12.75-.69,8.48-1.8,16.94-3.59,25.26-1.85,8.29-4.34,16.52-8.34,24.03,3.84-7.59,6.16-15.84,7.84-24.14,1.69-8.31,2.71-16.75,3.29-25.21.27-4.23.46-8.47.55-12.71.09-4.24-.02-8.48,0-12.73l-.05-25.49.12-50.98.14-25.49.25-25.49Z"/><path class="dec-22" d="M212.84,202.9l.25,25.49.14,25.49.12,50.98-.05,25.49c.02,4.25-.09,8.49,0,12.73.09,4.24.28,8.48.55,12.71.59,8.46,1.61,16.9,3.29,25.21,1.68,8.3,4,16.54,7.84,24.14-3.99-7.52-6.49-15.74-8.34-24.03-1.79-8.32-2.9-16.78-3.59-25.26-.33-4.24-.56-8.49-.65-12.75-.1-4.26-.01-8.52-.05-12.76l-.05-25.49.12-50.98.14-25.49.25-25.49Z"/><polygon class="dec-23" points="305.64 312.63 347.03 333.84 265.24 333.84 263.07 312.63 305.64 312.63"/><polygon class="dec-39" points="103.07 333.84 146.17 311.61 192.29 312.63 192.29 333.84 103.07 333.84"/><path class="dec-25" d="M351.07,234.03l-2.83-1.53c-.82-.45-1.36-1.28-1.44-2.21-5.37-61.48-57.15-96.66-64.12-101.13-.48-.31-.77-.84-.77-1.42v-2.32h.02c.05.68.41,1.32,1.05,1.71,20.46,12.76,61.69,45.49,66.68,104.35.08,1.05.63,1.96,1.42,2.56Z"/><path class="dec-40" d="M83.67,230.94c-.12,2.08,1.54,3.83,3.62,3.83h6.72c.45,0,.88-.08,1.27-.24l.05-.02c.3-.11.57-.27.82-.45l.04-.03c.79-.6,1.33-1.51,1.42-2.56,4.99-58.85,46.22-91.59,66.68-104.35.64-.39,1-1.04,1.05-1.71.06-.53-.08-1.09-.43-1.56l-1.69-2.25c-.65-.85-1.81-1.14-2.77-.68-67.81,32.41-75.83,94.09-76.78,110.01Z"/><path class="dec-38" d="M96.2,234.03l2.83-1.53c.82-.45,1.36-1.28,1.44-2.21,5.37-61.48,57.15-96.66,64.12-101.13.48-.31.77-.84.77-1.42v-2.32h-.02c-.05.68-.41,1.32-1.05,1.71-20.46,12.76-61.69,45.49-66.68,104.35-.08,1.05-.63,1.96-1.42,2.56Z"/><polygon class="dec-24" points="264.21 169.3 263.22 172.43 260.41 168.47 257.71 158.72 264.21 169.3"/><path class="dec-41" d="M318.04,245.58l-3.83-5.11c-1.97-10.77-11.76-50.27-50.99-68.04l.99-3.13c29.56,13.68,50.77,42.36,53.84,76.28Z"/><path class="dec-29" d="M124.51,245.58h7.44c3.07-33.92,24.27-62.6,53.84-76.28l6.5-10.58c-37.06,12.71-64.38,46.37-67.77,86.87Z"/><polygon class="dec-27" points="185.79 169.3 186.78 172.43 189.59 168.47 192.29 158.72 185.79 169.3"/><path class="dec-26" d="M131.96,245.58l3.83-5.11c1.97-10.77,11.76-50.27,50.99-68.04l-.99-3.13c-29.56,13.68-50.77,42.36-53.84,76.28Z"/><path class="dec-28" d="M342.87,301.07l-2.42-4.41c-.37-.67-.41-1.46-.13-2.17,5.85-14.83,5.69-27.93,5.69-27.93h-20.42c-.64,0-1.24-.26-1.69-.71l-3.17-3.23h.01c.73.64,1.66,1,2.65,1h26.33c0,15.23-4.81,29.26-6.92,34.66-.36.92-.32,1.93.07,2.79Z"/><path class="dec-35" d="M85.75,257.18c.41,6.45,2.81,36.03,12.29,49.49.54.77,1.63.88,2.34.27l5.29-4.61c.38-.34.69-.74.89-1.18l.04-.08c.39-.86.43-1.87.07-2.79-2.1-5.4-6.92-19.43-6.92-34.66h26.33c.99,0,1.92-.36,2.65-1h.01c.26-.23.48-.48.68-.77l4.02-5.92h-46.51c-.69,0-1.23.57-1.18,1.25Z"/><path class="dec-34" d="M106.6,301.07l2.42-4.41c.37-.67.41-1.46.13-2.17-5.85-14.83-5.69-27.93-5.69-27.93h20.42c.64,0,1.24-.26,1.69-.71l3.17-3.23h-.01c-.73.64-1.66,1-2.65,1h-26.33c0,15.23,4.81,29.26,6.92,34.66.36.92.32,1.93-.07,2.79Z"/><path class="dec-36" d="M225.04,74.96v47.13c0,5.22-4.24,9.45-9.45,9.45h-3.45c1.05,0,1.89-.84,1.89-1.89v-27.48c-.1-.76-1.14-1.56-2.46-2.27-.01-.01-.02-.01-.02-.01-1.37-.73-3.03-1.38-4.27-1.82-.62-.23-.71-1.06-.14-1.4,5.97-3.66,14.01-16.3,16.83-20.95.06-.11.12-.21.18-.31.21-.34.55-.5.89-.47Z"/><path class="dec-42" d="M242.74,98.08c-2.46.87-6.57,2.56-6.76,4.1v27.48c0,1.05.85,1.89,1.89,1.89h-3.37c-5.22,0-9.45-4.23-9.45-9.45v-47.13c.32,0,.63.15.81.47.09.15.19.33.31.5,2.94,4.8,10.83,17.14,16.71,20.75.56.34.47,1.18-.13,1.4Z"/><path class="dec-37" d="M218.49,113.99c0,6.86-2.47,8.12-4.46,8.01v-19.82c-.1-.76-1.14-1.56-2.46-2.27.41.16,6.93,2.93,6.93,14.08Z"/><path class="dec-43" d="M231.51,113.99c0,6.86,2.47,8.12,4.46,8.01v-19.82c.1-.76,1.14-1.56,2.46-2.27-.41.16-6.93,2.93-6.93,14.08Z"/><path class="dec-11" d="M225.04,79.05v43.04c0,5.22-4.24,9.45-9.45,9.45h-3.45c.86,0,1.58-.56,1.81-1.35h.61c5.21,0,9.45-4.23,9.45-9.45v-6.84l1.04-34.85Z"/><path class="dec-12" d="M225.05,79.05v43.04c0,5.22,4.24,9.45,9.45,9.45h3.45c-.86,0-1.58-.56-1.81-1.35h-.61c-5.21,0-9.45-4.23-9.45-9.45v-6.84l-1.04-34.85Z"/><path class="dec-13" d="M212.84,148.37v6.44l-2.87,4.69-.72-9.36c-.08-1.02-.93-1.81-1.95-1.81h-18.79c-1.1,0-2.14-.46-2.88-1.26l-3.19-3.44c1.15.65,2.46,1.01,3.83,1.01h22.85c2.06,0,3.74,1.67,3.74,3.74Z"/><path class="dec-10" d="M237.16,148.37v6.44l2.87,4.69.72-9.36c.08-1.02.93-1.81,1.95-1.81h18.79c1.1,0,2.14-.46,2.88-1.26l3.19-3.44c-1.15.65-2.46,1.01-3.83,1.01h-22.85c-2.06,0-3.74,1.67-3.74,3.74Z"/></g></symbol>
+</svg>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav" aria-label="Primary">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Delta Erebus Group — home">
+      <svg class="brand-shield" viewBox="0 0 450 500" role="img" aria-label="Delta Erebus Group emblem"><use href="#de-shield"/></svg>
+      <span class="brand-text">
+        <span class="brand-name">DELTA EREBUS</span>
+        <span class="brand-sub">GROUP</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="#situation">Situation</a>
+      <a class="nav-link" href="#capabilities">Capabilities</a>
+      <a class="nav-link" href="#doctrine">Doctrine</a>
+      <a class="nav-link" href="#clientele">Clientele</a>
+      <a class="btn" href="#channel"><span>Request a Briefing</span></a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#situation"><span class="mono">01</span>Situation</a>
+  <a href="#capabilities"><span class="mono">02</span>Capabilities</a>
+  <a href="#doctrine"><span class="mono">03</span>Doctrine</a>
+  <a href="#clientele"><span class="mono">04</span>Clientele</a>
+  <a href="#difference"><span class="mono">05</span>The Difference</a>
+  <a href="#channel"><span class="mono">06</span>Open a Channel</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <canvas id="radar" aria-hidden="true"></canvas>
+  <div class="hero-vignette" aria-hidden="true"></div>
+
+  <div class="container hero-inner">
+    <p class="hero-eyebrow mono rise d1">Private Strategic Consultancy — Virginia, United States</p>
+    <h1>
+      <span class="rise d2" style="display:block">Navigate complexity.</span>
+      <span class="gold-text rise d3" style="display:block">Move with intent.</span>
+    </h1>
+    <p class="hero-sub rise d3">Delta Erebus supports mission-critical organizations and high-trust teams operating where clarity is non-negotiable.</p>
+    <div class="hero-cta rise d4">
+      <a class="btn" href="#channel"><span>Request a Briefing <span class="btn-arrow">→</span></span></a>
+      <a class="btn btn-ghost" href="#capabilities"><span>Review Capabilities</span></a>
+    </div>
+  </div>
+
+  <div class="hero-status rise d4">
+    <span class="pulse" aria-hidden="true"></span>
+    <span>CHANNEL OPEN&nbsp;&nbsp;·&nbsp;&nbsp;38.4°N 78.0°W<span class="hide-sm">&nbsp;&nbsp;·&nbsp;&nbsp;RESPONSE WINDOW 48H</span></span>
+  </div>
+  <div class="scroll-cue rise d4" aria-hidden="true">
+    <span class="mono">Scroll</span>
+    <span class="cue-line"></span>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ FILE 01 — SITUATION ============ -->
+<section class="situation" id="situation">
+  <div class="container">
+    <div>
+      <div class="file-head reveal"><span class="mono">File 01 — Situation</span></div>
+      <h2 class="reveal">A different kind<br>of consultancy.</h2>
+      <p class="lede reveal dl1">Delta Erebus works with <strong>mission-critical organizations, public-sector teams, and high-trust operators</strong> facing complexity, transition, growth, or operational friction.</p>
+    </div>
+    <div class="sit-side">
+      <div class="sit-point reveal dl2">
+        <span class="mono">Selective by design</span>
+        <p>We are not a volume practice. We take on a limited number of engagements at a time — and stay until the work holds.</p>
+      </div>
+      <div class="sit-point reveal dl3">
+        <span class="mono">Built for pressure</span>
+        <p>Our clients operate where failure is visible and drift is expensive. The work is structured accordingly.</p>
+      </div>
+      <div class="sit-point reveal dl4">
+        <span class="mono">How people find us</span>
+        <p>Most clients arrive by referral. <em>The rest find us the way you just did.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILE 02 — CAPABILITIES ============ -->
+<section class="capabilities" id="capabilities">
+  <div class="container">
+    <div class="file-head reveal"><span class="mono">File 02 — Capabilities</span></div>
+    <h2 class="reveal" style="margin-bottom:clamp(2.5rem,5vw,4rem)">What we do.</h2>
+    <div class="cap-grid">
+      <article class="cap reveal">
+        <span class="tick tl" aria-hidden="true"></span><span class="tick br" aria-hidden="true"></span>
+        <span class="cap-id mono">CAP.01</span>
+        <h3>Operational Intelligence</h3>
+        <p>Ground truth before strategy. We map how your organization actually runs — not how the org chart says it does.</p>
+      </article>
+      <article class="cap reveal dl1">
+        <span class="tick tl" aria-hidden="true"></span><span class="tick br" aria-hidden="true"></span>
+        <span class="cap-id mono">CAP.02</span>
+        <h3>Process Modernization</h3>
+        <p>Legacy workflows rebuilt to survive contact with reality. Fewer steps. Clearer ownership. Systems people actually use.</p>
+      </article>
+      <article class="cap reveal dl2">
+        <span class="tick tl" aria-hidden="true"></span><span class="tick br" aria-hidden="true"></span>
+        <span class="cap-id mono">CAP.03</span>
+        <h3>Strategic Alignment</h3>
+        <p>Leadership, teams, and vendors moving on the same axis — with decisions that hold after the meeting ends.</p>
+      </article>
+      <article class="cap reveal">
+        <span class="tick tl" aria-hidden="true"></span><span class="tick br" aria-hidden="true"></span>
+        <span class="cap-id mono">CAP.04</span>
+        <h3>Public-Sector Systems</h3>
+        <p>Modernization inside government constraints — procurement, compliance, continuity of service. We work where the rules are real.</p>
+      </article>
+      <article class="cap reveal dl1">
+        <span class="tick tl" aria-hidden="true"></span><span class="tick br" aria-hidden="true"></span>
+        <span class="cap-id mono">CAP.05</span>
+        <h3>Vendor &amp; Project Coordination</h3>
+        <p>One point of accountability across vendors, timelines, and dependencies. Drift is detected early — and corrected quietly.</p>
+      </article>
+      <article class="cap reveal dl2">
+        <span class="tick tl" aria-hidden="true"></span><span class="tick br" aria-hidden="true"></span>
+        <span class="cap-id mono">CAP.06</span>
+        <h3>Executive Decision Support</h3>
+        <p>Independent analysis for decisions that can't be unmade. Signal, not noise — delivered before the deadline, not after it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILE 03 — DOCTRINE ============ -->
+<section class="doctrine" id="doctrine">
+  <div class="container">
+    <div class="doctrine-intro">
+      <div class="file-head reveal"><span class="mono">File 03 — Doctrine</span></div>
+      <h2 class="reveal">How we think.</h2>
+      <p class="reveal dl1">Six principles. Applied in order. Every engagement, without exception.</p>
+    </div>
+    <ol class="doc-list">
+      <li class="doc reveal">
+        <span class="doc-n"><span>01</span></span>
+        <div>
+          <h3>Diagnose before prescribing.</h3>
+          <p>No recommendations until we understand the terrain. Assumptions are liabilities.</p>
+        </div>
+      </li>
+      <li class="doc reveal">
+        <span class="doc-n"><span>02</span></span>
+        <div>
+          <h3>Reduce noise.</h3>
+          <p>Most organizations don't lack information. They lack signal.</p>
+        </div>
+      </li>
+      <li class="doc reveal">
+        <span class="doc-n"><span>03</span></span>
+        <div>
+          <h3>Find the friction.</h3>
+          <p>Dysfunction hides in handoffs. We go where the work slows down.</p>
+        </div>
+      </li>
+      <li class="doc reveal">
+        <span class="doc-n"><span>04</span></span>
+        <div>
+          <h3>Clarify ownership.</h3>
+          <p>Every system needs a name attached. Ambiguity is where accountability dies.</p>
+        </div>
+      </li>
+      <li class="doc reveal">
+        <span class="doc-n"><span>05</span></span>
+        <div>
+          <h3>Build for pressure.</h3>
+          <p>If it only works in the deck, it doesn't work. We build for the bad week, not the demo.</p>
+        </div>
+      </li>
+      <li class="doc reveal">
+        <span class="doc-n"><span>06</span></span>
+        <div>
+          <h3>Move from confusion to execution.</h3>
+          <p>Clarity is not the deliverable. Movement is.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ FILE 04 — CLIENTELE ============ -->
+<section class="serve" id="clientele">
+  <div class="container">
+    <div>
+      <div class="file-head reveal"><span class="mono">File 04 — Clientele</span></div>
+      <h2 class="reveal">Who we serve.</h2>
+      <p class="serve-note reveal dl1">Engagement is selective by design. We work with a small number of organizations whose work cannot afford confusion, drift, or weak execution.</p>
+    </div>
+    <div>
+      <ul class="roster">
+        <li class="reveal"><span class="r-name">Local governments</span><span class="mono">Cleared</span></li>
+        <li class="reveal dl1"><span class="r-name">Public-sector departments</span><span class="mono">Cleared</span></li>
+        <li class="reveal dl2"><span class="r-name">Mission-critical organizations</span><span class="mono">Cleared</span></li>
+        <li class="reveal dl3"><span class="r-name">High-trust teams</span><span class="mono">Cleared</span></li>
+        <li class="reveal dl4"><span class="r-name">Leadership navigating change</span><span class="mono">Cleared</span></li>
+      </ul>
+      <p class="serve-close reveal dl5">If that describes your work — <span class="gold-text">you are in the right place.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILE 05 — THE DIFFERENCE ============ -->
+<section class="difference" id="difference">
+  <svg class="watermark" viewBox="0 0 450 500" aria-hidden="true"><use href="#de-shield"/></svg>
+  <div class="container">
+    <div class="diff-inner">
+      <div class="file-head reveal"><span class="mono">File 05 — The Difference</span></div>
+      <p class="neg reveal"><span class="mono">i</span><span class="neg-t">We do not sell <em>templates</em>.</span></p>
+      <p class="neg reveal dl1"><span class="mono">ii</span><span class="neg-t">We do not worship <em>complexity</em>.</span></p>
+      <p class="neg reveal dl2"><span class="mono">iii</span><span class="neg-t">We do not confuse <em>activity</em> with <em>progress</em>.</span></p>
+      <p class="aff gold-text reveal dl3">We enter unclear environments, identify what matters, and help teams move.</p>
+      <p class="aff-sub reveal dl4">That is the entire pitch. Everything else is execution.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILE 06 — OPEN A CHANNEL ============ -->
+<section class="contact" id="channel">
+  <div class="container">
+    <div class="contact-copy">
+      <div class="file-head reveal"><span class="mono">File 06 — Initiation</span></div>
+      <h2 class="reveal">Open a channel.</h2>
+      <p class="reveal dl1">No pitch decks. No pressure. A direct exchange about your situation — and an honest read on whether we are the right fit.</p>
+      <div class="channel-meta">
+        <div class="channel-row reveal dl2">
+          <span class="mono">Direct</span>
+          <a href="mailto:inquiries@deltaerebusgroup.com">inquiries@deltaerebusgroup.com</a>
+        </div>
+        <div class="channel-row reveal dl3">
+          <span class="mono">Response</span>
+          <p>Initial reply within 48 hours.</p>
+        </div>
+        <div class="channel-row reveal dl4">
+          <span class="mono">Discretion</span>
+          <p>Assumed. Not requested.</p>
+        </div>
+      </div>
+    </div>
+
+    <form class="console reveal dl2" id="briefingForm" novalidate>
+      <div class="console-head">
+        <span class="mono">Briefing Request</span>
+        <span class="status mono">Secure intake</span>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="f-org">Organization</label>
+          <input id="f-org" name="org" type="text" autocomplete="organization" placeholder="Agency, department, or company">
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-email">Return channel</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@organization.gov" required>
+      </div>
+      <div class="field">
+        <label for="f-brief">Situation summary</label>
+        <textarea id="f-brief" name="brief" placeholder="What is happening, what is at stake, and what does 'resolved' look like?"></textarea>
+      </div>
+      <button class="btn" type="submit"><span>Transmit Request <span class="btn-arrow">→</span></span></button>
+      <p class="console-note">Opens your mail client. Nothing is stored on this page.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container foot-inner">
+    <a class="foot-brand" href="#top" aria-label="Back to top">
+      <svg viewBox="0 0 450 500" aria-hidden="true"><use href="#de-shield"/></svg>
+      <span class="brand-text">
+        <span class="brand-name">DELTA EREBUS</span>
+        <span class="brand-sub">GROUP</span>
+      </span>
+    </a>
+    <div class="foot-links">
+      <a href="#situation">Situation</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#doctrine">Doctrine</a>
+      <a href="#channel">Contact</a>
+    </div>
+    <div class="foot-legal">
+      <span class="mono">© <span id="yr">2026</span> Delta Erebus Group LLC · Virginia, United States</span>
+      <span class="mono">Navigate complexity. Move with intent.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- utilities ---------- */
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- nav scroll state ---------- */
+const nav = document.getElementById("nav");
+const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 24);
+window.addEventListener("scroll", onScroll, {passive:true});
+onScroll();
+
+/* ---------- mobile menu ---------- */
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+function setMenu(open){
+  document.body.classList.toggle("menu-open", open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+  menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+}
+menuBtn.addEventListener("click", () => setMenu(!document.body.classList.contains("menu-open")));
+mobileMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+window.addEventListener("keydown", e => { if(e.key === "Escape") setMenu(false); });
+
+/* ---------- scroll reveals ---------- */
+const revealEls = document.querySelectorAll(".reveal");
+if(reduceMotion){
+  revealEls.forEach(el => el.classList.add("in"));
+}else{
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+    });
+  }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+  revealEls.forEach(el => io.observe(el));
+}
+
+/* ---------- briefing form → mailto ---------- */
+const form = document.getElementById("briefingForm");
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => (document.getElementById(id).value || "").trim();
+  const name = v("f-name"), org = v("f-org"), email = v("f-email"), brief = v("f-brief");
+  const subject = "Briefing Request — " + (org || name || "New Inquiry");
+  const body = [
+    "NAME: " + (name || "—"),
+    "ORGANIZATION: " + (org || "—"),
+    "RETURN CHANNEL: " + (email || "—"),
+    "",
+    "SITUATION SUMMARY:",
+    (brief || "—"),
+    "",
+    "— Sent via deltaerebusgroup.com"
+  ].join("\n");
+  window.location.href = "mailto:inquiries@deltaerebusgroup.com"
+    + "?subject=" + encodeURIComponent(subject)
+    + "&body=" + encodeURIComponent(body);
+});
+
+/* ---------- footer year ---------- */
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+/* ============================================================
+   THE SIGNAL MAP — hero radar canvas
+   A slow intelligence-map: concentric rings, a quiet sweep,
+   contacts that ping as the beam passes, brief signal lines.
+   ============================================================ */
+const canvas = document.getElementById("radar");
+const ctx = canvas.getContext("2d");
+const hero = document.querySelector(".hero");
+
+const GOLD = "204,169,106";
+const CHAMPAGNE = "246,233,199";
+
+/* deterministic pseudo-random so the map is identical every visit */
+function mulberry32(a){
+  return function(){
+    a |= 0; a = a + 0x6D2B79F5 | 0;
+    let t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+const rand = mulberry32(20260611);
+
+/* contacts in polar space around the radar origin */
+const NODE_COUNT = 26;
+const nodes = [];
+for(let i = 0; i < NODE_COUNT; i++){
+  nodes.push({
+    a: rand() * Math.PI * 2,            /* fixed bearing */
+    rf: 0.18 + rand() * 0.82,           /* fraction of max radius */
+    s: 1 + rand() * 1.6,                /* dot size */
+    ping: 0,
+    x: 0, y: 0
+  });
+}
+/* signal pairs: nearby bearings link briefly when both are lit */
+const pairs = [];
+for(let i = 0; i < nodes.length; i++){
+  for(let j = i + 1; j < nodes.length; j++){
+    let d = Math.abs(nodes[i].a - nodes[j].a);
+    d = Math.min(d, Math.PI * 2 - d);
+    if(d < 0.55 && Math.abs(nodes[i].rf - nodes[j].rf) < 0.3 && pairs.length < 16){
+      pairs.push([i, j]);
+    }
+  }
+}
+
+let W = 0, H = 0, DPR = 1, cx = 0, cy = 0, maxR = 0;
+function resize(){
+  DPR = Math.min(window.devicePixelRatio || 1, 2);
+  W = hero.clientWidth; H = hero.clientHeight;
+  canvas.width = W * DPR; canvas.height = H * DPR;
+  canvas.style.width = W + "px"; canvas.style.height = H + "px";
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  /* origin sits off-center right, echoing the asymmetric hero */
+  cx = W * (W < 700 ? 0.78 : 0.66);
+  cy = H * 0.46;
+  maxR = Math.min(W, H) * (W < 700 ? 0.62 : 0.58);
+  nodes.forEach(n => {
+    n.x = cx + Math.cos(n.a) * n.rf * maxR;
+    n.y = cy + Math.sin(n.a) * n.rf * maxR;
+  });
+}
+resize();
+window.addEventListener("resize", resize);
+
+function drawStatic(){
+  /* rings */
+  ctx.lineWidth = 1;
+  for(let r = 1; r <= 4; r++){
+    ctx.beginPath();
+    ctx.arc(cx, cy, maxR * (r / 4), 0, Math.PI * 2);
+    ctx.strokeStyle = "rgba(" + GOLD + "," + (r === 4 ? .10 : .055) + ")";
+    ctx.stroke();
+  }
+  /* inner reference ring + crosshair */
+  ctx.beginPath(); ctx.arc(cx, cy, maxR * 0.08, 0, Math.PI * 2);
+  ctx.strokeStyle = "rgba(" + GOLD + ",.22)"; ctx.stroke();
+  ctx.strokeStyle = "rgba(" + GOLD + ",.07)";
+  ctx.beginPath(); ctx.moveTo(cx - maxR, cy); ctx.lineTo(cx + maxR, cy); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(cx, cy - maxR); ctx.lineTo(cx, cy + maxR); ctx.stroke();
+  /* bearing ticks on outer ring */
+  for(let t = 0; t < 36; t++){
+    const a = (t / 36) * Math.PI * 2;
+    const r1 = maxR, r2 = maxR - (t % 9 === 0 ? 12 : 6);
+    ctx.beginPath();
+    ctx.moveTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1);
+    ctx.lineTo(cx + Math.cos(a) * r2, cy + Math.sin(a) * r2);
+    ctx.strokeStyle = "rgba(" + GOLD + "," + (t % 9 === 0 ? .18 : .08) + ")";
+    ctx.stroke();
+  }
+}
+
+function drawNodes(){
+  nodes.forEach(n => {
+    const base = 0.14 + n.ping * 0.65;
+    ctx.beginPath();
+    ctx.arc(n.x, n.y, n.s + n.ping * 1.2, 0, Math.PI * 2);
+    ctx.fillStyle = n.ping > 0.04
+      ? "rgba(" + CHAMPAGNE + "," + base + ")"
+      : "rgba(" + GOLD + "," + base + ")";
+    ctx.fill();
+    /* expanding ping ring */
+    if(n.ping > 0.02){
+      ctx.beginPath();
+      ctx.arc(n.x, n.y, 4 + (1 - n.ping) * 26, 0, Math.PI * 2);
+      ctx.strokeStyle = "rgba(" + GOLD + "," + (n.ping * 0.4) + ")";
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+  });
+  /* signal lines between mutually lit contacts */
+  pairs.forEach(p => {
+    const a = nodes[p[0]], b = nodes[p[1]];
+    const lum = Math.min(a.ping, b.ping);
+    if(lum > 0.05){
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y);
+      ctx.strokeStyle = "rgba(" + GOLD + "," + (lum * 0.3) + ")";
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+  });
+}
+
+const SWEEP_PERIOD = 15000;             /* one rotation: 15s — deliberate, unhurried */
+const TRAIL = Math.PI * 0.32;           /* trail length behind the beam */
+const hasConic = typeof ctx.createConicGradient === "function";
+let lastAngle = 0;
+let running = false, rafId = 0, t0 = performance.now();
+
+function frame(now){
+  if(!running) return;
+  const angle = (((now - t0) % SWEEP_PERIOD) / SWEEP_PERIOD) * Math.PI * 2;
+  ctx.clearRect(0, 0, W, H);
+  drawStatic();
+
+  /* sweep trail */
+  if(hasConic){
+    const g = ctx.createConicGradient(angle - TRAIL, cx, cy);
+    const tFrac = TRAIL / (Math.PI * 2);
+    g.addColorStop(0, "rgba(" + GOLD + ",0)");
+    g.addColorStop(tFrac * 0.85, "rgba(" + GOLD + ",0.10)");
+    g.addColorStop(tFrac, "rgba(" + CHAMPAGNE + ",0.16)");
+    g.addColorStop(Math.min(tFrac + 0.002, 1), "rgba(" + GOLD + ",0)");
+    g.addColorStop(1, "rgba(" + GOLD + ",0)");
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.arc(cx, cy, maxR, 0, Math.PI * 2);
+    ctx.closePath();
+    ctx.fillStyle = g;
+    ctx.fill();
+  }
+  /* beam leading edge */
+  ctx.beginPath();
+  ctx.moveTo(cx, cy);
+  ctx.lineTo(cx + Math.cos(angle) * maxR, cy + Math.sin(angle) * maxR);
+  ctx.strokeStyle = "rgba(" + CHAMPAGNE + ",0.34)";
+  ctx.lineWidth = 1.2;
+  ctx.stroke();
+
+  /* ping contacts the beam has just crossed */
+  nodes.forEach(n => {
+    const na = (n.a % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
+    const crossed = lastAngle <= angle
+      ? (na > lastAngle && na <= angle)
+      : (na > lastAngle || na <= angle);   /* wrap-around */
+    if(crossed) n.ping = 1;
+    n.ping *= 0.988;
+    if(n.ping < 0.01) n.ping = 0;
+  });
+  lastAngle = angle;
+
+  drawNodes();
+  rafId = requestAnimationFrame(frame);
+}
+
+function start(){ if(!running){ running = true; t0 = performance.now() - (lastAngle / (Math.PI * 2)) * SWEEP_PERIOD; rafId = requestAnimationFrame(frame); } }
+function stop(){ running = false; cancelAnimationFrame(rafId); }
+
+if(reduceMotion){
+  /* one calm static frame: the map, lit and silent */
+  drawStatic();
+  nodes.forEach((n, i) => { n.ping = (i % 3 === 0) ? 0.3 : 0; });
+  drawNodes();
+  window.addEventListener("resize", () => { ctx.clearRect(0,0,W,H); drawStatic(); drawNodes(); });
+}else{
+  /* run only while the hero is on screen and the tab is visible */
+  const visIo = new IntersectionObserver(en => {
+    en[0].isIntersecting ? start() : stop();
+  }, {threshold: 0.05});
+  visIo.observe(hero);
+  document.addEventListener("visibilitychange", () => {
+    document.hidden ? stop() : (hero.getBoundingClientRect().bottom > 0 && start());
+  });
+}
+
+})();
+</script>
+</body>
+</html>
